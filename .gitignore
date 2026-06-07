@@ -1,0 +1,35 @@
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments
+env/
+venv/
+.venv/
+
+# Data folders
+data/
+preprocessed_data/
+
+# Data files
+*.csv
+*.npy
+*.parquet
+*.zip
+*.xlsx
+
+# Trained models and checkpoints
+*.pt
+*.pth
+*.ckpt
+trained_models/
+trained_models_ensemble/
+
+# Outputs
+logs/
+results/
+runs/
+
+# System files
+.DS_Store
